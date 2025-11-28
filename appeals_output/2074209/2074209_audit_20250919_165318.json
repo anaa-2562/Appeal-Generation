@@ -1,0 +1,105 @@
+{
+  "timestamp": "2025-09-19 16:53:18",
+  "patient_id": "2074209",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "BCBS",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "As per review claim for DOS 02/22/2024 billed to BCBS checked WAYSTAR found claim and EOB as per which claim is processed on 11/26/2024 and Denied for These are non-covered services because this is not deemed a 'medical necessity 'by the payer. So checked in EXA found previous notes as per which claim was tasked to Appeal team but no appeal hasn't been sent yet. Hence appeal need to send via AVAILITY. CL#020240585017Q780X02 TFL 120Days JHC_DAKSH_K_05/05/2025",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "02/22/2024",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Memorial MRI",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Murrow, Dawn",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "3/5/2024",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "medical necessity",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "for",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "AVAILITY",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "13/09/1999",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "1234567",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "dr.azam",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "123",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "yash",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "98765432",
+      "source": "User"
+    },
+    "Units": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "CPT_Code": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "CPT_Description": {
+      "value": "CT heart scan with calcium scoring",
+      "source": "LLM"
+    },
+    "Service_Justification": {
+      "value": "This imaging was indicated to assess the patient's risk for coronary artery disease and inform preventative management decisions.",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "Z13.6 (screening for cardiovascular disorders)",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "No coronary artery calcification was identified; the total calcium score is zero, consistent with very low risk for coronary artery disease.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "Given the absence of coronary calcification and a calcium score of zero, this scan was necessary to accurately stratify coronary artery disease risk and guide preventive care.",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "Noncontrast computed tomography of the heart to evaluate coronary artery calcium.",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "Noncontrast CT scan of the heart to assess coronary artery calcium",
+    "Service_Justification": "Performed to evaluate coronary artery disease risk in a preventative setting for patient management.",
+    "Clinical_Findings": "No coronary artery calcification detected; total calcium score is 0, indicating very low risk for coronary artery disease.",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": "The scan was medically necessary to assess the patient\u2019s risk for coronary artery disease and guide preventative care."
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "timestamp": "2025-09-22 16:27:06",
+  "patient_id": "2067583",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "UNITED HEALTHCARE",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "As per prior note claim#EK49580749 was denied for PR-50: These are non-covered services because this is not deemed a 'medical necessity'by the payer & as per previous notes claim was route to coding team on 04/01/2025 and appeal was sent under ticket#PIQ-64661268. So checked the status of appeal on UHC portal and found appeal was closed due to We've completed our review and have dismissed your request based on timely filing. You'll receive a letter from us shortly with additional information. So as per instruction need to adjust the claim. JHC_achaudhary06/04/2025",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "02/16/2024",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Memorial MRI",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Medwedeff, Lisa",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "4/2/2024",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "medical necessity",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "EK49580749",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Portal",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Units": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "CPT_Code": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "CPT_Description": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "Service_Justification": {
+      "value": "CT imaging was indicated to evaluate for coronary artery calcification and to investigate potential cardiopulmonary pathology.",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "Z13.6 (screening for cardiovascular disorders)",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "No evidence of coronary artery calcification, lung mass, consolidation, suspicious pulmonary nodule, pericardial, or bony abnormality was identified.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "Imaging was necessary to exclude coronary artery disease and other thoracic conditions based on clinical suspicion and risk assessment.",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "Limited computed tomography of the chest was performed to assess coronary artery calcium.",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "Limited CT chest performed for coronary calcium scoring",
+    "Service_Justification": "CT chest was necessary to evaluate for coronary artery calcification and assess for cardiopulmonary abnormalities.",
+    "Clinical_Findings": "No lung mass, consolidation, or suspicious nodule. No coronary artery calcification. No pericardial or bony abnormalities.",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": "Imaging was required to rule out coronary artery disease and other thoracic pathology in the clinical context."
+  }
+}

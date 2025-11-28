@@ -1,0 +1,105 @@
+{
+  "timestamp": "2025-09-22 16:39:19",
+  "patient_id": "2316225",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "United Healthcare Medicare Advantage",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "Working on appeals as per review claim was denied for invoice   hence sent appeal through portal   under ticket # PIQ-70555008\r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "03/13/2025",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Memorial MRI & Diagnostic,LLC",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Jennings, Judy",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "4/8/2025",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "medical necessity",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "KEN5235492600",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Portal",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Units": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "CPT_Code": {
+      "value": "77055",
+      "source": "LLM"
+    },
+    "CPT_Description": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "Service_Justification": {
+      "value": "Assessment of carotid and vertebral arteries was indicated to investigate dizziness and exclude significant arterial stenosis.",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "R42 (dizziness and giddiness), I65.29 (occlusion and stenosis of unspecified carotid artery)",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "There is minimal fibrofatty plaque within the carotid arteries, no evidence of significant stenosis, and normal antegrade flow in the cervical vertebral arteries.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "Imaging was medically necessary to rule out significant carotid artery stenosis as a potential etiology for the patient's dizziness, given the clinical presentation.",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "Carotid Doppler ultrasound was performed to evaluate for vascular causes of dizziness.",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "Carotid Doppler ultrasound to assess for vascular abnormalities due to dizziness.",
+    "Service_Justification": "Evaluation of carotid and vertebral arteries was necessary to investigate dizziness and rule out significant stenosis.",
+    "Clinical_Findings": "Minimal fibrofatty plaque in carotid arteries; no hemodynamically significant stenosis; antegrade flow in cervical vertebral arteries.",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": "Imaging was required to exclude significant carotid stenosis as a cause of the patient\u2019s dizziness."
+  }
+}

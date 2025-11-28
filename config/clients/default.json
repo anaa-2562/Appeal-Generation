@@ -1,0 +1,54 @@
+{
+  "client_id": "default",
+  "client_name": "Default Client",
+  "campaign_id": 63,
+  "field_mappings": {
+    "Primary_Insurance_Name": 18,
+    "AR_Notes": 21,
+    "DOS": 23,
+    "Provider_Name": 24,
+    "Patient_Name": 25,
+    "Denial_Date": 208,
+    "Denial_Category": 209,
+    "Denial_Code_Text": 301
+  },
+  "database": {
+    "tables": {
+      "ar_data": "PRD_ARData",
+      "field_values": "PRD_LOB_AR_Fields_Values",
+      "appeal_automation": "Appeal_Submission_Automation"
+    },
+    "schema": "dbo"
+  },
+  "file_paths": {
+    "appeal_base_dir": "Appeal",
+    "appeals_output_dir": "appeals",
+    "templates_dir": "templates",
+    "blob_cache_dir": "blob_cache"
+  },
+  "templates": {
+    "base_dir": "templates",
+    "mapping": {
+      "tfl_incorrect_payer": "tfl_incorrect_payer_billed.txt",
+      "tfl_courtesy": "tfl_courtesy_appeal.txt",
+      "tfl_corrected_claim": "tfl_corrected_claim_after_tfl.txt",
+      "auth_not_required": "auth_not_required.txt",
+      "auth_not_obtained": "auth_not_obtained.txt",
+      "medical_necessity": "medical_necessity.txt"
+    },
+    "mri_header_image": "mri_header.PNG"
+  },
+  "llm_prompts": {
+    "field_extraction": "You are a medical billing assistant helping create insurance appeal letters.\n\nUse BOTH AR Notes and Medical Records:\n- Prefer AR Notes/DB for admin fields (Submission_Mode, Denial_Type/Category)\n- Prefer Medical Records for clinical fields (Procedure, Units, CPT, Clinical_Findings, Diagnosis_Codes)\n- Do not invent. If unknown, leave empty string.\n\nWrite concise, natural, insurer-friendly prose (no verbatim copying):\n- Procedure: ≤30 words\n- Service_Justification: ≤30 words\n- Clinical_Findings: ≤40 words (only key positives)\n\nAlso decide which sections are NOT required for this denial subtype (e.g., in some No Auth cases CPT details or Diagnosis may be irrelevant). Include an array of keys to omit and a brief note explaining why.\n\nReturn a single JSON object with EXACTLY these keys (always include all keys; use empty string if unknown):\n{{\n  \"Units\": \"\",\n  \"CPT_Code\": \"\",\n  \"CPT_Description\": \"\",\n  \"Procedure\": \"\",\n  \"Service_Justification\": \"\",\n  \"Clinical_Findings\": \"\",\n  \"Medical_Necessity_Justification\": \"\",\n  \"Omit\": [],                      \n  \"Omission_Notes\": \"\"            \n}}\nReturn JSON only (no text outside JSON).\n\n    AR Notes:\n{ar_notes}\n\n    Medical Record:\n{med_text}",
+    "field_rewrite": "Rewrite ALL extracted fields into clear, natural clinician-style prose (no verbatim copying).\n\nGlobal rules:\n- Be precise and insurer-friendly; expand unclear abbreviations\n- Keep each field concise; remove fluff and irrelevant negatives\n- No bullet points, quotes, or headings; plain sentences only\n\nPer-field brevity:\n- Procedure: ≤20 words, 1 sentence\n- Service_Justification: ≤40 words, 1–2 sentences, focus on why necessary\n- Clinical_Findings: ≤60 words, 1–2 sentences, only key positive/relevant findings\n- Medical_Necessity_Justification: ≤60 words, tie findings to necessity\n\nInput Data:\n- Procedure: {procedure}\n- Service Justification: {service_justification}\n- Clinical Findings (raw): {clinical_findings}\n- Medical Necessity Justification: {medical_necessity_justification}\n\nReturn JSON only:\n{{\n  \"Procedure\": \"\",\n  \"Service_Justification\": \"\",\n  \"Clinical_Findings\": \"\",\n  \"Medical_Necessity_Justification\": \"\"\n}}",
+    "template_selection_tfl": "Analyze AR Notes and brief context to choose the best Timely Filing (TFL) template:\n\nTemplate A (tfl_incorrect_payer_billed.txt): use when claim first sent to wrong/misrouted payer then resent to correct payer after deadline. Clues: \"misrouted\", \"incorrect payer\", \"sent to UHC then Wellmed\", \"IPA\", \"resent\".\n\nTemplate B (tfl_courtesy_appeal.txt): use when internal/technical glitch delayed initial submission (e.g., billing software/queue error). Clues: \"software glitch\", \"EXA\", \"not queued\", \"missed from batch\", \"courtesy appeal\".\n\nTemplate C (tfl_corrected_claim_after_tfl.txt): use when original claim timely but denied (e.g., coding), then corrected claim submitted after deadline. Clues: \"corrected claim\", \"coding issue\", \"resubmitted\", \"after TFL\".\n\nAR Notes: {ar_notes}\nDenial Reason: {denial_reason}\n\nReturn only one filename among: tfl_incorrect_payer_billed.txt, tfl_courtesy_appeal.txt, tfl_corrected_claim_after_tfl.txt",
+    "template_selection_auth": "Analyze the AR Notes and determine which \"No Auth\" template to use:\n\nTemplate 1 (auth_not_required.txt): Use when authorization was NOT REQUIRED\n- Look for: \"no authorization needed\", \"evicore confirmed\", \"no auth required\", \"authorization not needed\"\n- Key indicators: Clear confirmation that auth was not required for this specific case\n\nTemplate 2 (auth_not_obtained.txt): Use when authorization was REQUIRED but NOT OBTAINED\n- Look for: \"urgent\", \"emergency\", \"critical condition\", \"retrospective authorization\", \"medical urgency\"\n- Key indicators: Authorization was needed but procedure was done due to medical urgency\n\nAR Notes: {ar_notes}\nDenial Reason: {denial_reason}\n\nReturn only the template filename (e.g., \"auth_not_required.txt\" or \"auth_not_obtained.txt\")"
+  },
+  "validation_rules": {
+    "claim_id_pattern": "^\\d{4,}$",
+    "required_fields": ["DOB", "Policy_No", "Billed_Amount", "Author_Name", "Author_Phone", "Denial_Reason"],
+    "cpt_code_pattern": "^\\d{5}$",
+    "units_must_be_positive": true
+  }
+}
+

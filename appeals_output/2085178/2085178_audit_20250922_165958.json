@@ -1,0 +1,97 @@
+{
+  "timestamp": "2025-09-22 16:59:58",
+  "patient_id": "2085178",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "BCBS",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "\"Claim#02025217500QBCT0X00 denied by BCBS on 08/18/2025 for CO197-Precertification/authorization/notification/pre-treatment absent. We have Obtained retroauth is approved under this Auth#269406850  Valid Date  02/27/2024 - 02/27/2024. Hence resubmitted CC via waystar. CC TFL-120 days from DOD\r\nJHC_MAK_08/19/2025\"\r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "02/27/2024",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Memorial MRI & Diagnostic,LLC",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Mcgarity, Gina",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "3/27/2024",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "no auth",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "02024079504789H0X01",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Waystar",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "{}",
+      "source": "User"
+    },
+    "CPT_Code": {
+      "value": "77375",
+      "source": "LLM"
+    },
+    "Service_Justification": {
+      "value": "Imaging was indicated to assess for carotid artery stenosis in the context of abnormal neck soft tissue findings.",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "I65.29 (atherosclerosis of carotid artery), E04.1 (thyroid nodules)",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "There is mild calcific atherosclerotic plaque in the proximal internal carotid arteries and distal right common carotid artery, along with bilateral thyroid nodules. No significant stenosis, occlusion, or dissection is present.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "Given the presence of abnormal neck soft tissue and suspected vascular disease, imaging was required to exclude clinically significant carotid artery stenosis.",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "CT angiography of the neck was performed to evaluate the carotid and vertebral arteries.",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "CT angiography of the neck to assess carotid and vertebral arteries",
+    "Service_Justification": "Imaging was required to evaluate for carotid vascular stenosis due to abnormal soft tissue findings in the neck.",
+    "Clinical_Findings": "Mild calcific atherosclerotic plaque in proximal internal carotid arteries and distal right common carotid artery; bilateral thyroid nodules; no significant stenosis, occlusion, or dissection.",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": "The exam was medically necessary to rule out significant carotid vascular stenosis in a patient with abnormal neck soft tissue and suspected vascular pathology."
+  }
+}

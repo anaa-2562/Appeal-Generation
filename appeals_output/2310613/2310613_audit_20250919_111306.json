@@ -1,0 +1,104 @@
+{
+  "timestamp": "2025-09-19 11:13:06",
+  "patient_id": "2310613",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "MEDICARE PART B",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "\"Claim#2225066116300 denied by mdcr on 03/12/2025 for CO151-Payment adjusted because the payer deems the information submitted does not support this many/frequency of services. Per call to Mdcr on 8552528782 s/w Terresa, call ref#011211142589917-1, Rep said That only 2 units are allowed for the procedure code 73218 and we have billed 4 units in a day. Rep said we have two options, either submit only 2 units or send appeal with MR on all the 4 services/units. Hence, sent it to jindal supervisor for review.\r\nJHC_MAK_04/24/2025\"\r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "03/03/2025",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Fonocho, Ernest MD",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Hernandez, Jessica",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "3/12/2025",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "Medical Necessity",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "2225066116300",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Phone",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "120325",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "739873928",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "azam",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "987",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "yash",
+      "source": "User"
+    },
+    "Author_Title": {
+      "value": "hdw",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "99086567",
+      "source": "User"
+    },
+    "Units": {
+      "value": "4",
+      "source": "LLM"
+    },
+    "CPT_Code": {
+      "value": "73218",
+      "source": "LLM"
+    },
+    "CPT_Description": {
+      "value": "MRI Tibia Fibula wo IV Contrast",
+      "source": "LLM"
+    },
+    "Service_Justification": {
+      "value": "The requested MRI of the tibia and fibula without IV contrast was performed to thoroughly evaluate the patient's ongoing symptoms, which include pain, numbness, and tingling in both lower extremities. These symptoms are associated with a diagnosed neuromuscular junction disorder and myopathy, and have not improved with conservative management. Advanced imaging was needed to assess the extent of muscle and nerve involvement and guide further treatment.",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "123",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "Imaging revealed significant muscle edema in both quadriceps and adductor compartments, with lesser involvement of the biceps muscles. Mild edema was also seen in both gastrocnemius muscles. There is moderate edema surrounding both proximal sciatic nerves, which may explain the patient's neurological symptoms. No fractures were identified, and bone marrow signals were normal. Mild fatty atrophy was noted in the left vastus lateralis muscle. There were no signs of intramuscular fluid collections, tendon abnormalities, or tenosynovitis. The soft tissues appeared normal.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "This MRI was medically necessary to clarify the cause of the patient's persistent lower extremity pain and neurological symptoms, which are consistent with possible polymyositis and sciatica. The imaging findings provide essential information for diagnosis and management, including the potential need for biopsy or other targeted interventions. Without advanced imaging, it would not be possible to accurately assess the extent of muscle and nerve involvement or to develop an appropriate treatment plan.",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Service_Justification": "Multiplanar, multisequence noncontrast MR imaging of the bilateral femora and tibia/fibula was performed due to neuromuscular junction disorder, myopathy, and bilateral femur-tibia fibula pain, numbness, and tingling in the lower extremities.",
+    "Diagnosis_Codes": "",
+    "Clinical_Findings": "Muscular edema at bilateral quadriceps and adductor compartments, and to a lesser extent the bilateral biceps long head muscles. Mild edema also present at bilateral gastrocnemius muscles. Moderate edema surrounds bilateral proximal sciatic nerves. No fracture. Visualized bone marrow signal is normal. Mild fatty atrophy of the left vastus lateralis. No intramuscular fluid collection. No focal tendon signal abnormality or evidence for tenosynovitis. Soft tissues normal.",
+    "Medical_Necessity_Justification": "Imaging was medically necessary to evaluate neuromuscular junction disorder and myopathy, as patient presented with bilateral femur-tibia fibula pain, numbness, and tingling in the lower extremities. Findings suggest polymyositis and possible sciatica, which require further clinical correlation and may warrant biopsy."
+  }
+}

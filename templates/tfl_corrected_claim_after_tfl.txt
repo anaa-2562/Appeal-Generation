@@ -1,0 +1,36 @@
+Name of Patient: {{ Patient_Name }} 
+
+Member ID: {{ Policy_No }} 
+
+DOB: {{ DOB }} 
+
+Claim id: {{ ICN_Number }}  
+
+DOS: {{ DOS }} 
+
+Billed Amount: {{ Billed_Amount }} 
+
+ 
+SUBJECT: APPEAL FOR TIMELY FILING
+
+Dear {{ Payer_Name }} Appeals Team,
+
+We are appealing your denial for past timely filing. We understand the importance of adhering to filing deadlines; however, the claim could not be submitted within the allowed timely filing limit.
+
+This claim was initially submitted to {{ Payer_Name }} on {{ Initial_Submission_Date }} within timely filing limit, which got denied by payer for {{ Initial_Denial_Reason }} under claim#
+ {{ Original_Claim_ID }}. After that we contacted our coding team and submitted the corrected claim to {{ Payer_Name }} again on {{ Resubmission_Date }} with correct coding. 
+ However, due to some technical glitch between our clearinghouse '{{ Clearinghouse_Name }}' and billing software '{{ Billing_Software_Name }}', we were unable to trace the EOBs for 
+ the particular payer and, due to which, we were unaware of the denial of the claim. This caused delay in submission of the claim. The late submission of the claim was purely unintended.
+
+Due to unforeseen circumstances, this service was medically necessary, and coverage would provide significant relief to the patient. We are writing to request that this claim is
+ reconsidered for payment since late submission of the claim was purely unintended. Our office provided medically necessary services to your member in good faith. Non-payment
+  of the claim would be a financial loss to our provider who has rendered the services with good intentions. In consideration for the services rendered, our facility is seeking 
+  reimbursement from your office. We are requesting that you reconsider your denial of this claim and process the claim for payment.
+
+Attached Docs: {{ Attached_Documents }}
+
+Sincerely,
+{{ Sender_Name }}
+{{ Sender_Title }}
+
+

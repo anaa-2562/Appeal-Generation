@@ -1,0 +1,25 @@
+Name of Patient: {{ Patient_Name }}
+Member ID: {{ Policy_No }}
+DOB: {{ DOB }}
+Claim #: {{ ICN_Number }}
+DOS: {{ DOS }}
+Billed Amount: {{ Billed_Amount }}
+
+Dear Appeals Department,
+
+I am writing on behalf of my patient, {{ Patient_Name }}, to appeal the denial citing {{ Denial_Reason }} for services rendered on {{ DOS }}. I respectfully request reconsideration of this decision for the following reasons.
+
+We billed {{ Units }} units of CPT {{ CPT_Code }} – {{ CPT_Description }}. This was medically necessary because {{ Service_Justification }}. 
+
+The patient presented with {{ Clinical_Findings }}. The need for {{ Units }} units was supported by {{ Medical_Necessity_Justification }}.
+
+Given these circumstances, the billed services are consistent with accepted standards of care and supported by the patient’s presentation and clinical findings. Denial of this claim does not reflect the medical necessity of the services rendered.
+We kindly request that the denial be overturned and coverage for the {{ Units }} units of CPT {{ CPT_Code }} be approved. Our primary goal is to ensure patients receive the care they need to maintain their health and well-being.
+
+We have attached complete medical records and imaging reports for your review. We believe that providing this care was in the best interest of the patient’s health and aligned with the standards of medical practice to keep Health-care Providers motivated for their services. 
+
+ Thank you for your prompt attention to this appeal. I look forward to your favorable reconsideration.
+
+Sincerely,  
+{{ Author_Name }}  
+{{ Author_Phone }}

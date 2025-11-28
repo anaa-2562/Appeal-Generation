@@ -1,0 +1,105 @@
+{
+  "timestamp": "2025-09-25 14:47:51",
+  "patient_id": "2316225",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "United Healthcare Medicare Advantage",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "Working on appeals as per review claim was denied for invoice   hence sent appeal through portal   under ticket # PIQ-70555008\r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "03/13/2025",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Memorial MRI & Diagnostic,LLC",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Jennings, Judy",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "4/8/2025",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "medical necessity",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "KEN5235492600",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Portal",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Units": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "CPT_Code": {
+      "value": "77055",
+      "source": "LLM"
+    },
+    "CPT_Description": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "Service_Justification": {
+      "value": "Dizziness may result from carotid artery disease or reduced cerebral perfusion. Ultrasound is necessary to evaluate for vascular stenosis or plaque contributing to symptoms.",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "R42 (dizziness and giddiness)",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "Minimal fibrofatty plaque was present in the distal common and proximal internal carotid arteries. Peak systolic velocities were normal, with no significant stenosis. Vertebral arteries showed normal antegrade flow.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "The patient's dizziness warranted evaluation for carotid or vertebral artery stenosis. Imaging findings support the need to rule out vascular causes of symptoms.",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "Carotid Doppler ultrasound was performed to assess for carotid or vertebral artery stenosis in a patient with dizziness.",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "A carotid Doppler ultrasound was performed to evaluate the carotid arteries in a patient presenting with dizziness. The examination included grayscale and color Doppler imaging of the distal common carotid and proximal internal carotid arteries, as well as assessment of peak systolic velocities in both carotid and vertebral arteries. The study aimed to identify any significant stenosis or abnormal blood flow that could explain the patient\u2019s symptoms.",
+    "Service_Justification": "The patient presented with dizziness, a symptom that can be associated with carotid artery disease or compromised cerebral blood flow. A carotid Doppler ultrasound is a non-invasive, clinically appropriate diagnostic tool to assess for stenosis or plaque that may contribute to these symptoms. Early detection of vascular abnormalities is essential for timely intervention and prevention of potential complications.",
+    "Clinical_Findings": "Imaging revealed only minimal fibrofatty plaque in the distal common and proximal internal carotid arteries. Peak systolic velocities were within normal limits, and there was no evidence of hemodynamically significant stenosis. Cervical vertebral arteries demonstrated normal antegrade flow bilaterally. No comparison studies were available.",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": ""
+  }
+}

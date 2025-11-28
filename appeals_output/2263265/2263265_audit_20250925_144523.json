@@ -1,0 +1,105 @@
+{
+  "timestamp": "2025-09-25 14:45:23",
+  "patient_id": "2263265",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "BCBS",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "\"Working on correspondence rec on 06/26/2025 said The Home Plan has determined that the request for appeal is ineligible because provider appeals are not accepted. The member or provider on behalf of the member appeal must be submitted for review, along with a signed member authorization. Hence sent to jindal supervisor for sending appeal.\r\nJHC_MAK_07/07/2025\"\r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "12/26/2024",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Memorial MRI & Diagnostic,LLC",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Engle, Timothy",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "1/14/2025",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "medical necessity",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "436250N37500X02",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Correspondence",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Units": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "CPT_Code": {
+      "value": "77055",
+      "source": "LLM"
+    },
+    "CPT_Description": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "Service_Justification": {
+      "value": "Imaging was required to determine the etiology of chronic left knee pain, exclude acute injury, and inform treatment decisions in the absence of trauma or prior surgery.",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "S83.241A (complex tear of lateral meniscus, left knee), M17.11 (unilateral primary osteoarthritis, left knee), M23.261 (cartilage defect, left knee), M71.21 (popliteal cyst, left knee)",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "MRI demonstrated a complex posterior root tear and horizontal tear of the lateral meniscus, a large full-thickness cartilage defect at the patella, moderate medial compartment osteoarthritis, and a small popliteal cyst. No acute fracture or osteonecrosis was identified.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "Significant meniscal tears, cartilage loss, and degenerative joint disease identified on MRI directly correlate with the patient\u2019s symptoms and require advanced imaging to guide further management and prevent progression.",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "A non-contrast MRI of the left knee was performed to assess persistent pain and evaluate for internal joint pathology.",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "The patient underwent a non-contrast MRI of the left knee using multiplanar, multisequence imaging. This exam was performed to evaluate persistent left knee pain without history of injury or trauma. The MRI provided detailed visualization of the joint structures, including menisci, cartilage, ligaments, and tendons, allowing for assessment of internal derangements and degenerative changes. Comparison was made to a prior study from December 16, 2024, to assess for interval changes.",
+    "Service_Justification": "MRI of the left knee without contrast was medically necessary to investigate ongoing knee pain in a patient with no history of trauma or surgery. The imaging was required to clarify the cause of symptoms, rule out acute injury, and guide further management. The exam enabled identification of meniscal tears, cartilage defects, and degenerative changes, which are critical for determining appropriate treatment and preventing further joint deterioration.",
+    "Clinical_Findings": "The MRI revealed a complex tear involving the posterior root attachment of the lateral meniscus, as well as a horizontal tear of the body and anterior horn of the lateral meniscus. There is a large full-thickness cartilage defect along the median patellar ridge and medial patellar facet, moderate medial compartment degenerative joint disease, and a small popliteal cyst. No acute fracture or osteonecrosis was seen.",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": ""
+  }
+}

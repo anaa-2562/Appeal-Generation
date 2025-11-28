@@ -1,0 +1,93 @@
+{
+  "timestamp": "2025-09-19 19:00:35",
+  "patient_id": "2358445",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "UHC",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "Working on appeals as per review claim was denied for Auth  hence sent appeal through portal under ticket #   PIQ-70145501\r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "05/12/2025",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Memorial MRI & Diagnostic,LLC",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Oliphant, Eric",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "5/22/2025",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "no auth",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "WAS",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Portal",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "19/09/1999",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "1234567",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "Dr.Ravi",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "123",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "yash",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "9876543",
+      "source": "User"
+    },
+    "Service_Justification": {
+      "value": "Echocardiography is indicated to evaluate cardiac structure and function due to hypertension and suspected aortic root enlargement.",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "I10 (essential hypertension), I35.0 (aortic root dilation), I34.0 (mitral regurgitation), I51.7 (restrictive diastolic dysfunction)",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "There is severe left atrial enlargement, aortic root dilation measuring 4.2 cm, mild mitral regurgitation, restrictive diastolic filling pattern, and preserved left ventricular ejection fraction.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "Imaging is required to assess hypertension-related cardiac changes and confirm aortic root dilation, which directly impacts ongoing treatment decisions.",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "Comprehensive transthoracic echocardiogram with M mode, color, and spectral Doppler for hypertension assessment.",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "2D echocardiogram with M mode, color and spectral Doppler for hypertension evaluation",
+    "Service_Justification": "Echocardiogram performed to assess cardiac structure and function in a patient with hypertension and suspected aortic root dilation.",
+    "Clinical_Findings": "Severely dilated left atrium, dilated aortic root (4.2 cm), mild mitral regurgitation, restrictive diastolic function, normal ejection fraction.",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": "Imaging was necessary to evaluate cardiac complications of hypertension and to assess aortic root dilation, guiding further management."
+  }
+}

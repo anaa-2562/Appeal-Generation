@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Appeal Letter Service</title>
+    <link rel="stylesheet" href="{{ APP_BASE_PATH }}/staticAppealFiling/styles.css" />
+    <style>
+      #app-frame { width: 100%; height: 80vh; border: 1px solid #e5e5e5; border-radius: 6px; margin-top: 16px; display:none; }
+    </style>
+  </head>
+  <body>
+    <div class="appbar"><div class="wrap"><div class="brand">Appeal Letter Service</div></div></div>
+    <div class="container">
+      <div class="card">
+        <h1>Start a new appeal</h1>
+        <p class="muted">Enter the Provider Patient ID / Claim ID to begin extraction.</p>
+        <form id="start-form" method="post" action="{{ url_for('process') | safe}}">
+          <label>Provider Patient ID / Claim ID</label>
+          <input type="text" name="claim_id" id="claim_id" placeholder="e.g., 2310609" required />
+          <div class="actions">
+            <button type="submit">Start / Resume</button>
+          </div>
+        </form>
+        <div id="status" class="muted" style="margin-top:8px"></div>
+        <iframe id="app-frame" title="Appeal Flow"></iframe>
+      </div>
+    </div>
+    <script>
+      (function(){
+        const form = document.getElementById('start-form');
+        const frame = document.getElementById('app-frame');
+        const statusEl = document.getElementById('status');
+        function setStatus(t){ if(statusEl){ statusEl.textContent = t||''; } }
+        form?.addEventListener('submit', async (ev)=>{
+          ev.preventDefault();
+          try{
+            const fd = new FormData(form);
+            const claimId = (fd.get('claim_id')||'').toString().trim();
+            if(!claimId){ setStatus('Please enter a claim id'); return; }
+            setStatus('Starting…');
+            const resp = await fetch(form.action, { method:'POST', body: fd, redirect:'follow' });
+            if(!resp.ok && resp.status !== 303){ setStatus('Failed to start'); return; }
+            frame.style.display = 'block';
+            frame.src = '{{ url_for("review_get") }}' + '?claim_id=' + encodeURIComponent(claimId);
+            setStatus('');
+          }catch(e){ setStatus('Error: ' + (e?.message||e)); }
+        });
+      })();
+    </script>
+  </body>
+  </html>
+

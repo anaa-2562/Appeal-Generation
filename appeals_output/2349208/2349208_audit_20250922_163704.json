@@ -1,0 +1,101 @@
+{
+  "timestamp": "2025-09-22 16:37:04",
+  "patient_id": "2349208",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "UHC MEDICARE ADVANTAGE",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "Working on appeals as per review claim was denied for Medical necessity hence sent appeal through Portal    under ticket # PIQ-70017974\r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "04/30/2025",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Memorial MRI & Diagnostic,LLC",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Torres, Joe",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "5/21/2025",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "medical necessity",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "WAS",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Portal",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Units": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "CPT_Code": {
+      "value": "11211",
+      "source": "LLM"
+    },
+    "CPT_Description": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "Service_Justification": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "{}",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "",
+    "Service_Justification": "",
+    "Clinical_Findings": "",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": ""
+  }
+}

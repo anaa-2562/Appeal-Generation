@@ -1,0 +1,93 @@
+{
+  "timestamp": "2025-09-19 12:53:01",
+  "patient_id": "2151939",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "AETNA",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "Appeal send through availity under ticket# AR03182025144047359 . JHC_TT 03/18/2025",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "06/28/2024",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Beckman, Nicholas MD",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Blaschke, Sabrina",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "7/8/2024",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "no auth",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Availity",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "12/02/1987",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "123456",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "dr.azam",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "123",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "yash",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "9876543",
+      "source": "User"
+    },
+    "Service_Justification": {
+      "value": "Imaging was needed to evaluate ongoing left knee pain and suspected internal derangement, and to inform treatment decisions.",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "S83.512A (sprain of anterior cruciate ligament of left knee), M22.02 (trochlear dysplasia), M71.20 (popliteal cyst, unspecified knee)",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "There is mild edema near the proximal anterior cruciate ligament consistent with a grade 1 sprain, trochlear hypoplasia, and a popliteal cyst. No meniscal or ligament tears or fractures are present.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "Acute left knee pain, effusion, and weight-bearing difficulty after injury required MRI to assess for internal derangement and guide management.",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "Magnetic resonance imaging of the left knee without contrast to assess acute pain and suspected internal derangement.",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "MRI of the left knee without contrast to evaluate acute pain and internal derangement.",
+    "Service_Justification": "Imaging was required to assess persistent left knee pain, possible internal derangement, and to guide further management.",
+    "Clinical_Findings": "Mild edema around proximal ACL suggesting grade 1 sprain, hypoplasia of trochlea, popliteal cyst, no meniscal or ligament tears, no fractures.",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": "Patient presented with acute left knee pain, effusion, and difficulty bearing weight following injury. MRI was necessary to evaluate for internal derangement and guide treatment."
+  }
+}

@@ -1,0 +1,49 @@
+Name of Patient: {{ Patient_Name }} 
+
+Member ID: {{ Policy_No }} 
+
+DOB: {{ DOB }}  
+
+Claim id: {{ ICN_Number }}  
+
+DOS: {{ DOS }}  
+
+Billed Amount: {{ Billed_Amount }}  
+
+ 
+
+Dear {{ Primary_Insurance_Name }} Appeals Team ,  
+
+ 
+
+We are appealing your denial for past timely filing. We understand the importance of adhering to filing deadlines  
+however the claim could not be submitted within the allowed timely filing.  
+
+ 
+
+We are appealing your denial for past timely filing. We understand the importance of adhering to filing deadlines  
+however the claim could not be submitted within the allowed timely filing. This claim was initially submitted to  
+{{ Previous_Payer | default('UHC') }} on {{ First_Submit_Date | default('MM/DD/YYYY') }} within timely filing limit but got denied for misrouted claim and then we contacted  
+{{ Previous_Payer | default('UHC') }} and we got to know that patient has {{ Correct_Payer | default('Wellmed') }} as IPA of {{ Previous_Payer | default('UHC') }} and claim needs to be submitted to  
+{{ Correct_Payer | default('Wellmed') }} directly. After that we submitted the claim to {{ Correct_Payer | default('Wellmed') }} on {{ Resubmitted_Date | default('MM/DD/YYYY') }} but it got denied for untimely  
+filing. Due to some technical glitch between our clearing house ‘Waystar’ and billing software ‘EXA’ we were  
+unable to trace the eobs of the particular payer due to which we were unaware of the denial of the claim, this  
+caused delay in submission of the claim to correct payer. The late submission of the claim was purely unintended.  
+
+ 
+
+Due to unforeseen circumstances, this service was medically necessary, and coverage would provide significant  
+relief to the patient. We are writing to request that this claim is reconsidered for payment since late submission  
+of the claim was purely unintended. Our office provided medically necessary services to your member in good  
+faith. Non payment of the claim would be a financial loss to our provider who has rendered the services with  
+good intentions. In consideration for the services rendered, our facility is seeking reimbursement from your  
+office. We are requesting that you reconsider your denial of this claim and process the claim for payment.  
+
+Attached Docs: POTF and all related MR of the claim.  
+
+ 
+
+Sincerely,  
+{{ Author_Name }}  
+Sr. Claim Analyst. 
+

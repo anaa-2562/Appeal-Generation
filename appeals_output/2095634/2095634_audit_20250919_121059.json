@@ -1,0 +1,89 @@
+{
+  "timestamp": "2025-09-19 12:10:59",
+  "patient_id": "2095634",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "UNITED HEALTHCARE",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "Claim# EL036851660045798622 denied on 04/19/2024 UHC denied for no auth. No valid auth found in EXA for the billed dos. Hence need to send the courtesy appeal through UHC portal or fax# 8019382100. Appeal TFL- 90 days from dod. JHC_TT 04/01/2025\r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "04/01/2024",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "#N/A",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Ordonez, Grosvin",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "4/16/2024",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "no auth",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "EL036851660045798622",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Portal or Fax",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "823802",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "6372637",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "ydgug",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "233",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "yfud",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "36",
+      "source": "User"
+    },
+    "Service_Justification": {
+      "value": "The patient experienced persistent symptoms including constipation, early satiety, bloating, and fatigue. Advanced imaging was performed to thoroughly assess for any underlying causes or abnormalities within the abdomen and pelvis that could explain these symptoms.",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "The CT scan did not reveal any acute abnormalities. Notable findings included an enlarged prostate gland with associated bladder muscle changes, diffuse thickening of the urinary bladder wall, and a left-sided inguinal hernia containing fat. There were also chronic changes at the lumbar spine, specifically at L5, with mild forward slippage over S1. No masses, kidney stones, fluid collections, or suspicious lymph nodes were identified. A small, simple cyst was noted in the right kidney, which does not require further follow-up. There was no evidence of diverticulitis or fluid accumulation in the abdomen.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "The imaging study was essential to evaluate the patient's ongoing gastrointestinal and constitutional symptoms, and to exclude serious or acute conditions in the abdomen and pelvis that may require prompt medical attention.",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "CT scan of the abdomen and pelvis with and without contrast",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "CT Abdomen Pelvis W WO Contrast",
+    "Service_Justification": "Patient presents with constipation, early satiety, bloating, and fatigue. CT imaging of abdomen and pelvis with and without contrast performed to evaluate for underlying pathology.",
+    "Clinical_Findings": "No acute abnormalities. Enlarged prostate gland with detrusor hypertrophy. Diffuse urinary bladder wall thickening. Left-sided fat-containing inguinal hernia. Chronic palatoplasty defects at L5 with grade 1 anterolisthesis of L5 over S1. No focal parenchymal mass, hydronephrosis, stone, or perinephric fluid. Anterior cortical simple cyst in right kidney lower pole (10 mm, no follow-up needed). No evidence of diverticulitis, ascites, or suspicious adenopathy.",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": "Imaging was medically necessary to evaluate symptoms of constipation, early satiety, bloating, and fatigue, and to rule out acute abdominal or pelvic pathology."
+  }
+}

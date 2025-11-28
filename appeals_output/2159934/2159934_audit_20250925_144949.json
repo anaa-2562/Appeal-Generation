@@ -1,0 +1,105 @@
+{
+  "timestamp": "2025-09-25 14:49:49",
+  "patient_id": "2159934",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "BCBS",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "DOS 07/12/2024 As Per review on EXA, claim was billed to BCBS ,EOB found on waystar,claim#0202419950601B80X00 was partially Denied on 07/24/2024 due to Documentation does not support that the services rendered were medically necessary. & as per prevuious notes Corrected claim was send through waystar,claim#0202419950601B80X03 was partially denied on 11/04/2024 due to same denial reason  & as per previous notes appeal was sent through Availity on 05/01/2025 then checked on availity & found appeal  is in process under this case#190645533, as per instruction we need to allow 45-60 business days to process the appeal hence need follow up ..............JHC_rk_ 06/02/2025\r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "07/12/2024",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Sundarakumar, Dinesh Kumar MD",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Hernandez-Garza, Ana",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "7/24/2024",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "medical necessity",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "0202419950601B80X03",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Availity",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Units": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "CPT_Code": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "CPT_Description": {
+      "value": "MRI Brain with and without contrast",
+      "source": "LLM"
+    },
+    "Service_Justification": {
+      "value": "MRI of the brain was required to evaluate loss of sensation and weakness, as it detects subtle ischemic or structural abnormalities not evident on standard exams. Contrast was used to improve detection of lesions.",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "R20.0 (anesthesia of skin), G81.9 (hemiplegia, unspecified), I67.89 (other cerebrovascular disease)",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "Imaging showed mild age-related brain atrophy and chronic microangiopathic ischemic changes in periventricular and subcortical white matter. No acute intracranial pathology, focal lesions, hemorrhage, hydrocephalus, mass effect, or abnormal enhancement were present.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "Given the patient's sensory loss and weakness, advanced imaging was essential to exclude acute or chronic central nervous system disease and to guide further neurological management.",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "Comprehensive brain MRI with and without contrast was performed to assess neurological deficits, using multiplanar and multi-sequence imaging.",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "The patient underwent a comprehensive MRI of the brain, both with and without contrast, to evaluate neurological symptoms including loss of sensation and weakness. The study included multiplanar, multi-sequence imaging such as sagittal T1, FLAIR, axial T2 gradient, and postcontrast sequences. A total of 7 mL of Gadavist contrast was administered to enhance visualization of intracranial structures and assess for any acute or chronic abnormalities.",
+    "Service_Justification": "MRI brain with and without contrast was medically necessary to investigate the patient\u2019s reported neurological symptoms of loss of sensation and weakness. This advanced imaging modality is essential for detecting subtle brain pathology, including ischemic changes, infarcts, or other structural abnormalities that may not be apparent on routine examination. The use of contrast further improves diagnostic accuracy for potential lesions or enhancement patterns.",
+    "Clinical_Findings": "Imaging revealed mild generalized parenchymal involution consistent with age and periventricular and subcortical white matter high T2 signal changes, suggestive of chronic microangiopathy ischemia. No acute intracranial abnormality, focal lesions, hemorrhage, hydrocephalus, or mass effect were identified. The midline structures and posterior fossa were unremarkable, and no abnormal enhancement was seen.",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": "The MRI was indicated due to the patient\u2019s clinical presentation of loss of sensation and weakness, which warranted thorough evaluation for possible central nervous system pathology. The imaging findings support the need for advanced diagnostic assessment to rule out acute or chronic neurological conditions and guide further management."
+  }
+}

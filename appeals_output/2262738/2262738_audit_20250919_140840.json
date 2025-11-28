@@ -1,0 +1,105 @@
+{
+  "timestamp": "2025-09-19 14:08:40",
+  "patient_id": "2262738",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "BCBS",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "Claim# 0202435950299Z00X01 deneid on 02/11/2025 BCBS denied for medical necessity.checked on CMS.gov found Under Article A57207 CPT belongs to Group 1 and Diag. belongs to group 2. Claim was send to coding team for review but no response received. Hence send the claim to coding team again for review. JHC_TT 04/01/2025\r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "12/23/2024",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Lee, Henry MD",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Mccarty, Sean",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "1/14/2025",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "medical necessity",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "0202435950299Z00X01",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "12/03/1978",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "1234567",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "dr.azam",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "123",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "yash",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "98765432",
+      "source": "User"
+    },
+    "Units": {
+      "value": "2",
+      "source": "LLM"
+    },
+    "CPT_Code": {
+      "value": "72148",
+      "source": "LLM"
+    },
+    "CPT_Description": {
+      "value": "MRI lumbar spine without contrast",
+      "source": "LLM"
+    },
+    "Service_Justification": {
+      "value": "Imaging was indicated to evaluate multilevel foraminal stenosis and exclude acute pathology in a patient with ongoing low back pain.",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "M54.5 (low back pain), M48.06 (spinal stenosis, lumbar region), M47.816 (facet arthropathy, lumbar), D18.09 (hemangioma, other sites)",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "There is mild to moderate foraminal stenosis at multiple levels, most pronounced at right L4-5, with mild lateral recess stenosis at L4-5, disc bulging, facet joint arthrosis, and a T1 hyperintense sacral lesion likely representing hemangioma or lipoma.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "Persistent low back pain and neurological symptoms required advanced imaging to determine the underlying cause, inform treatment decisions, and rule out acute or aggressive pathology.",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "Magnetic resonance imaging of the lumbar spine without contrast was performed to assess back pain and neurological deficits.",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "MRI of the lumbar spine without contrast to evaluate back pain and neurological symptoms.",
+    "Service_Justification": "Imaging was necessary to assess multilevel foraminal stenosis and rule out acute pathology in a patient with persistent low back pain.",
+    "Clinical_Findings": "Multilevel mild to moderate foraminal stenosis, most severe at L4-5 right; mild stenosis of lateral recesses at L4-5; disc bulging; facet arthrosis; T1 hyperintense lesion in sacrum likely hemangioma or lipoma.",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": "Advanced imaging was required to clarify the cause of persistent low back pain and neurological symptoms, guiding further management and excluding acute or aggressive pathology."
+  }
+}

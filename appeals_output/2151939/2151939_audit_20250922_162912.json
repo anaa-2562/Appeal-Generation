@@ -1,0 +1,93 @@
+{
+  "timestamp": "2025-09-22 16:29:12",
+  "patient_id": "2151939",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "AETNA",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "Working on appeals as per review claim was denied for AUTH hence sent appeal through fax number #  8594558650\r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "06/28/2024",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Memorial MRI & Diagnostic,LLC",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Blaschke, Sabrina",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "7/8/2024",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "no auth",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "FOR",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Fax",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Service_Justification": {
+      "value": "Imaging was indicated to evaluate acute left knee pain and suspected internal derangement, and to assist in treatment planning.",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "M23.8 (other internal derangement of knee), S83.511A (sprain of anterior cruciate ligament of left knee), M71.2 (popliteal cyst), Q74.8 (other specified congenital malformations of musculoskeletal system)",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "There is mild edema near the proximal anterior cruciate ligament consistent with a grade 1 sprain, hypoplastic trochlea, and a popliteal cyst. No fracture or cartilage defect is present.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "The patient experienced acute left knee pain, effusion, and impaired weight-bearing after injury. MRI was essential to assess ligament integrity and exclude significant internal pathology.",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "Magnetic resonance imaging of the left knee without contrast to assess pain and internal derangement.",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "MRI of the left knee without contrast to evaluate pain and internal derangement.",
+    "Service_Justification": "Imaging was required to assess acute left knee pain, possible internal derangement, and to guide further management.",
+    "Clinical_Findings": "Mild edema around proximal ACL suggesting grade 1 sprain, hypoplasia of trochlea, popliteal cyst, no fractures or chondral defects.",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": "Patient presented with acute left knee pain, effusion, and difficulty bearing weight following injury. MRI was necessary to evaluate internal structures and exclude significant pathology."
+  }
+}

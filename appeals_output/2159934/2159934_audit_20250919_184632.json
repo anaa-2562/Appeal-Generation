@@ -1,0 +1,101 @@
+{
+  "timestamp": "2025-09-19 18:46:32",
+  "patient_id": "2159934",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "BCBS",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "DOS 07/12/2024 As Per review on EXA, claim was billed to BCBS ,EOB found on waystar,claim#0202419950601B80X00 was partially Denied on 07/24/2024 due to Documentation does not support that the services rendered were medically necessary. & as per prevuious notes Corrected claim was send through waystar,claim#0202419950601B80X03 was partially denied on 11/04/2024 due to same denial reason  & as per previous notes appeal was sent through Availity on 05/01/2025 then checked on availity & found appeal  is in process under this case#190645533, as per instruction we need to allow 45-60 business days to process the appeal hence need follow up ..............JHC_rk_ 06/02/2025\r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "07/12/2024",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Sundarakumar, Dinesh Kumar MD",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Hernandez-Garza, Ana",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "7/24/2024",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "medical necessity",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "0202419950601B80X03",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Availity",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "12/09/1999",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "1234567",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "dr.ravi",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "123",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "yash",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "1234567",
+      "source": "User"
+    },
+    "Units": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "CPT_Code": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "CPT_Description": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "Service_Justification": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "{}",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "",
+    "Service_Justification": "",
+    "Clinical_Findings": "",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": ""
+  }
+}

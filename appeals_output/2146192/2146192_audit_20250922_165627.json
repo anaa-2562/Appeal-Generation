@@ -1,0 +1,93 @@
+{
+  "timestamp": "2025-09-22 16:56:27",
+  "patient_id": "2146192",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "WELLMED NETWORK/ UHC / HUMANA",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "Claim#240621525657 WELLMED den claim on 08/08/2024 for Services not authorized by network/primary care providers appeal sent on 06/12/2025 so call at @8005507691 s/w Shirley as per her appeal rec on 06/12/2025 under DCN#251630214P075000092 it was still under review so need to allow more time . Hence need to allow time . TAT- 60 BD . call ref#121637. jhc_sb_08/18/2025\r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "06/19/2024",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Memorial MRI & Diagnostic,LLC",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Brooks, Shameka",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "8/24/2024",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "no auth",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "WAS",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Appeal",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Service_Justification": {
+      "value": "Advanced imaging was indicated to evaluate multilevel disc herniations, spinal canal narrowing, and nerve root compression responsible for persistent symptoms.",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "M54.5 (low back pain), M51.26 (other intervertebral disc displacement, lumbar region), M48.06 (spinal stenosis, lumbar region)",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "Imaging revealed moderate narrowing and dehydration of the L3-4 and L5-S1 discs, broad-based herniations, annular tears, spinal stenosis, and L5-S1 nerve root impingement.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "Imaging was necessary to characterize lumbar spine pathology and inform treatment decisions for ongoing pain and neurological deficits.",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "Magnetic resonance imaging of the lumbar spine with and without contrast to assess back pain and nerve root compression.",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "MRI of the lumbar spine with and without contrast to evaluate back pain and nerve root impingement.",
+    "Service_Justification": "Advanced imaging was required to assess multilevel disc herniations, spinal stenosis, and nerve root impingement causing persistent symptoms.",
+    "Clinical_Findings": "Moderate L3-4 and L5-S1 disc space narrowing, disc dehydration, broad-based herniations, annular tears, spinal stenosis, and nerve root impingement at L5-S1. No fracture or spondylolisthesis.",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": "Imaging was medically necessary to determine the extent of lumbar pathology and guide further management for ongoing lower back pain and neurological symptoms."
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "timestamp": "2025-09-25 12:16:28",
+  "patient_id": "2067583",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "UNITED HEALTHCARE",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "As per prior note claim#EK49580749 was denied for PR-50: These are non-covered services because this is not deemed a 'medical necessity'by the payer & as per previous notes claim was route to coding team on 04/01/2025 and appeal was sent under ticket#PIQ-64661268. So checked the status of appeal on UHC portal and found appeal was closed due to We've completed our review and have dismissed your request based on timely filing. You'll receive a letter from us shortly with additional information. So as per instruction need to adjust the claim. JHC_achaudhary06/04/2025",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "02/16/2024",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Memorial MRI",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Medwedeff, Lisa",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "4/2/2024",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "medical necessity",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "EK49580749",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Portal",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Units": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "CPT_Code": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "CPT_Description": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "Service_Justification": {
+      "value": "The scan was necessary to evaluate for coronary artery calcification and cardiopulmonary abnormalities, aiding in cardiovascular risk assessment and management in patients with risk factors or clinical suspicion.",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "Z13.6 (encounter for screening for cardiovascular disorders), Z91.89 (other specified personal risk factors, not elsewhere classified)",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "No lung masses, nodules, or consolidation were identified. The tracheobronchial tree was clear, with no pericardial thickening, effusion, or cardiomegaly. No coronary artery calcification or osseous lesions were present.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "Imaging was required to exclude significant cardiopulmonary disease and assess coronary artery calcification for cardiovascular risk, as no prior studies were available to establish a baseline.",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "A limited chest CT was performed for coronary calcium scoring and evaluation of thoracic structures using dose-optimized 2.5 mm axial images.",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "A limited CT scan of the chest was performed as part of a coronary calcium scoring study. The exam utilized transverse axial images reconstructed at 2.5 mm slice thickness with soft tissue algorithm, and included AEC and CARE dose optimization. The purpose of the procedure was to evaluate the lungs, tracheobronchial tree, heart, and osseous structures for any abnormalities, as well as to assess for coronary artery calcification.",
+    "Service_Justification": "This limited CT chest scan was medically indicated to assess for potential cardiopulmonary abnormalities and to evaluate for coronary artery calcification, which is an important risk factor for cardiovascular disease. The imaging provides valuable diagnostic information to guide further management and risk stratification, especially in patients with risk factors or clinical suspicion for coronary artery disease.",
+    "Clinical_Findings": "The CT scan revealed no suspicious mass, consolidation, or lung nodule. The tracheobronchial tree was clear of gross endobronchial lesions. There was no pericardial thickening, fluid, or cardiomegaly. No coronary artery calcification was detected. The osseous structures showed no lytic or blastic lesions and no bony erosion.",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": "The CT chest was performed to rule out significant cardiopulmonary pathology and to assess for coronary artery calcification, which is clinically relevant for cardiovascular risk assessment. The absence of prior studies necessitated imaging to establish a baseline and guide further care."
+  }
+}

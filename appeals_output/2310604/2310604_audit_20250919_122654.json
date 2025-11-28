@@ -1,0 +1,105 @@
+{
+  "timestamp": "2025-09-19 12:26:54",
+  "patient_id": "2310604",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "MEDICARE PART B",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "\"Claim#2225066116260 denied by mdcr on 03/12/2025 for CO151-Payment adjusted because the payer deems the information submitted does not support this many/frequency of services. Per call to Mdcr on 8552528782 s/w Terresa, call ref#011211142589917-1, Rep said That only 2 units are allowed for the procedure code 73218 and we have billed 4 units in a day. Rep said we have two options, either submit only 2 units or send appeal with MR on all the 4 services/units. Hence, sent it to jindal supervisor for review.\r\nJHC_MAK_04/24/2025\"\r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "03/03/2025",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Fonocho, Ernest MD",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Hernandez, Jessica",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "3/12/2025",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "medical necessity",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "2225066116260",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Appeal",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "12/3/1990",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "1234567",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "dr.azam",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "123",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "yash",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "987654",
+      "source": "User"
+    },
+    "Units": {
+      "value": "4",
+      "source": "LLM"
+    },
+    "CPT_Code": {
+      "value": "73218",
+      "source": "LLM"
+    },
+    "CPT_Description": {
+      "value": "{cpt description}",
+      "source": "LLM"
+    },
+    "Service_Justification": {
+      "value": "Imaging is indicated to assess for neuromuscular junction disorders and myopathy in a patient with bilateral lower extremity pain, numbness, and tingling.",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "M60.9 (myositis, unspecified), M79.2 (neuralgia and neuritis, unspecified), M54.3 (sciatica), R20.0 (anesthesia of skin), R52 (pain, unspecified)",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "There is muscular edema in both quadriceps and adductor compartments, mild edema in both gastrocnemius muscles, and moderate edema around both proximal sciatic nerves. No fractures or intramuscular fluid collections are present.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "The presence of bilateral muscular and sciatic nerve edema, along with pain, numbness, and tingling, warrants MRI evaluation to diagnose possible myopathy, polymyositis, or sciatica.",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "MRI of bilateral femur and tibia/fibula without intravenous contrast.",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "MRI FEMUR RIGHT WO IV CONTRAST, MRI TIBIA FIBULA RIGHT WO IV CONTRAST, MRI FEMUR LEFT WO IV CONTRAST, MRI TIBIA FIBULA LEFT WO IV CONTRAST",
+    "Service_Justification": "Patient presents with bilateral femur and tibia/fibula pain, numbness, and tingling in lower extremities. MRI performed to evaluate for neuromuscular junction disorder and myopathy.",
+    "Clinical_Findings": "Muscular edema at bilateral quadriceps and adductor compartments, mild edema at bilateral gastrocnemius muscles, moderate edema surrounding bilateral proximal sciatic nerves. No fracture or intramuscular fluid collection.",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": "Imaging is necessary to evaluate for possible polymyositis, myopathy, and correlation for sciatica due to clinical presentation of pain, numbness, and tingling in bilateral lower extremities."
+  }
+}

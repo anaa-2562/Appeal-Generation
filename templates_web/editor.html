@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Letter Editor</title>
+    <link rel="stylesheet" href="{{ APP_BASE_PATH }}/staticAppealFiling/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <a href="{{ APP_BASE_PATH }}/review?claim_id={{ claim_id }}">← Back to Review</a>
+      <h1>Edit Letter</h1>
+      <form method="post" action="{{ url_for('apply_edits') }}">
+        <input type="hidden" name="claim_id" value="{{ claim_id }}" />
+        <textarea name="letter_text" rows="16" style="width:100%">{{ letter }}</textarea>
+        <div class="actions">
+          <button type="submit">Apply Edits</button>
+        </div>
+      </form>
+
+      <h2>Attachments</h2>
+      <form method="post" action="{{ url_for('merge') }}">
+        <input type="hidden" name="claim_id" value="{{ claim_id }}" />
+        <div>
+          <label><input type="checkbox" name="include_letter" checked /> Include Letter</label>
+        </div>
+        <div>
+          <label><input type="checkbox" name="include_mr" {% if not mr_exists %}disabled{% endif %}/> Include MR</label>
+          <span class="muted">{{ 'Available' if mr_exists else 'Not found' }}</span>
+        </div>
+        <div>
+          <label><input type="checkbox" name="include_referral" {% if not ref_exists %}disabled{% endif %}/> Include Referral</label>
+          <span class="muted">{{ 'Available' if ref_exists else 'Not found' }}</span>
+        </div>
+        <div>
+          <label><input type="checkbox" name="include_eob" {% if not eob_exists %}disabled{% endif %}/> Include EOB</label>
+          <span class="muted">{{ 'Available' if eob_exists else 'Not found' }}</span>
+        </div>
+        <div class="actions">
+          <button type="submit">Build merged PDF</button>
+        </div>
+      </form>
+
+      <h2>Downloads</h2>
+      <ul>
+        <li>{% if mr_exists %}<a href="{{ url_for('download', kind='raw', claim_id=claim_id) }}?doc=mr">Download MR</a>{% else %}<span class="muted">MR not found</span>{% endif %}</li>
+        <li>{% if ref_exists %}<a href="{{ url_for('download', kind='raw', claim_id=claim_id) }}?doc=referral">Download Referral</a>{% else %}<span class="muted">Referral not found</span>{% endif %}</li>
+        <li>{% if eob_exists %}<a href="{{ url_for('download', kind='raw', claim_id=claim_id) }}?doc=eob">Download EOB</a>{% else %}<span class="muted">EOB not found</span>{% endif %}</li>
+      </ul>
+
+      {% if merged_created %}
+        <p>✅ Merged package created. <a href="/download/merged/{{ claim_id }}">Download</a></p>
+      {% endif %}
+    </div>
+  </body>
+</html>
+

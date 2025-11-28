@@ -1,0 +1,36 @@
+Name of Patient: {{ Patient_Name }} 
+
+Member ID: {{ Policy_No }} 
+
+DOB: {{ DOB }} 
+
+Claim id: {{ ICN_Number }}  
+
+DOS: {{ DOS }} 
+
+Billed Amount: {{ Billed_Amount }} 
+
+SUBJECT: APPEAL FOR TIMELY FILING
+
+Dear {{ Payer_Name }} Appeals Team,
+
+We are appealing your denial for past timely filing. We understand the importance of adhering to filing deadlines; however, the claim could not be submitted within the allowed timely filing limit.
+
+This claim was initially created on {{ Initial_Creation_Date }} via our billing software {{ Billing_Software_Name }}. However, due to a technical glitch in the software with this patient account,
+ the claim was not queued in the billing sequence and was missed from the billing batch and submitted on {{ Actual_Submission_Date }}. Non-submission of the claim was purely unintentional
+  as we are providing service in good faith, but software glitches sometimes create situations like this. We hope you understand that digitization sometimes has its own hurdles and this was one of them.
+
+The procedure was urgently needed due to the patient’s continuous pain, which could have led to dangerous health complications and potentially impacted their ability to perform daily activities.
+
+Due to unforeseen circumstances, this service was medically necessary, and coverage would provide significant relief to the patient.
+
+Our office provided medically necessary services to your member in good faith. In consideration for the services rendered, our facility is seeking reimbursement from your office.
+ Non-payment of the claim would be a financial loss to our provider who has rendered the services with good intentions. We are requesting that you reconsider your denial of this claim and process the claim for payment.
+
+Attached Docs: {{ Attached_Documents }}
+
+Sincerely,
+
+{{ Sender_Name }}
+{{ Sender_Title }}
+

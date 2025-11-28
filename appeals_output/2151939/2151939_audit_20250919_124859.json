@@ -1,0 +1,85 @@
+{
+  "timestamp": "2025-09-19 12:48:59",
+  "patient_id": "2151939",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "AETNA",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "Appeal send through availity under ticket# AR03182025144047359 . JHC_TT 03/18/2025",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "06/28/2024",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Beckman, Nicholas MD",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Blaschke, Sabrina",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "7/8/2024",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "no auth",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "12/04/1984",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "123456",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "dr.azam",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "123",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "yash",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "9876543",
+      "source": "User"
+    },
+    "Service_Justification": {
+      "value": "sydiuydud",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "eqwewew",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "{procedure}",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "",
+    "Service_Justification": "",
+    "Clinical_Findings": "",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": ""
+  }
+}

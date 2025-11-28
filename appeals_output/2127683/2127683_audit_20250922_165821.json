@@ -1,0 +1,89 @@
+{
+  "timestamp": "2025-09-22 16:58:21",
+  "patient_id": "2127683",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "AETNA",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "claim#EA37D6B9G0000 AETNA den claim on 06/03/2024 for authorization absent appeal sent on 05/29/2025 so call at @8886323862 s/w Ben as per him appeal rec on 05/29/2025 under document id#250529057795 appeal got upheld on 05/31/2025 for submitted untimely appeal tfl- 180 days from dod , as per discussion there is no scope of payment need to write off the claim . Hence adjusted the claim . call ref#252369809. jhc_sb_07/23/2025\r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "05/21/2024",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Platenberg, Robert Craig MD",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Alvarez Zapata, Claudia Andrea",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "6/3/2024",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "no auth",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "WAS",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Fax",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "{}",
+      "source": "User"
+    },
+    "Service_Justification": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "{}",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "",
+    "Service_Justification": "",
+    "Clinical_Findings": "",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": ""
+  }
+}

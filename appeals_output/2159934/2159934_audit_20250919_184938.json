@@ -1,0 +1,105 @@
+{
+  "timestamp": "2025-09-19 18:49:38",
+  "patient_id": "2159934",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "BCBS",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "DOS 07/12/2024 As Per review on EXA, claim was billed to BCBS ,EOB found on waystar,claim#0202419950601B80X00 was partially Denied on 07/24/2024 due to Documentation does not support that the services rendered were medically necessary. & as per prevuious notes Corrected claim was send through waystar,claim#0202419950601B80X03 was partially denied on 11/04/2024 due to same denial reason  & as per previous notes appeal was sent through Availity on 05/01/2025 then checked on availity & found appeal  is in process under this case#190645533, as per instruction we need to allow 45-60 business days to process the appeal hence need follow up ..............JHC_rk_ 06/02/2025\r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "07/12/2024",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Sundarakumar, Dinesh Kumar MD",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Hernandez-Garza, Ana",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "7/24/2024",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "medical necessity",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "0202419950601B80X03",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Availity",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "19/08/1999",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "1234567",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "dr.RAVI",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "123",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "YASH",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "987654",
+      "source": "User"
+    },
+    "Units": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "CPT_Code": {
+      "value": "{}",
+      "source": "LLM"
+    },
+    "CPT_Description": {
+      "value": "MRI brain with and without contrast",
+      "source": "LLM"
+    },
+    "Service_Justification": {
+      "value": "Imaging was required to evaluate sensory loss and weakness and to exclude acute intracranial disease.",
+      "source": "LLM"
+    },
+    "Diagnosis_Codes": {
+      "value": "R20.0 (anesthesia), M62.81 (muscle weakness), I67.89 (other cerebrovascular disease)",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "No acute intracranial abnormality was detected. Mild generalized brain atrophy and chronic microangiopathic ischemic changes were observed, without focal lesions or mass effect.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "The patient\u2019s sensory loss and weakness necessitated advanced imaging to rule out acute or chronic intracranial pathology, given the clinical concern for neurological disease.",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "Magnetic resonance imaging of the brain was performed with and without contrast to assess neurological symptoms.",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "MRI of the brain performed with and without contrast to evaluate neurological symptoms.",
+    "Service_Justification": "Imaging was necessary to assess loss of sensation and weakness, ruling out acute intracranial pathology.",
+    "Clinical_Findings": "No acute intracranial abnormality. Mild generalized parenchymal involution and chronic microangiopathy ischemia. No focal lesions or mass effect.",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": "The patient presented with loss of sensation and weakness, warranting advanced imaging to exclude acute or chronic neurological conditions."
+  }
+}

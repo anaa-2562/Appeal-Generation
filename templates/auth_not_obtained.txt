@@ -1,0 +1,51 @@
+Name of Patient: {{ Patient_Name }}
+
+Member ID: {{ Policy_No }}
+
+DOB: {{ DOB }}
+
+Claim: {{ ICN_Number }}
+
+DOS: {{ DOS }}
+
+Billed Amount: {{ Billed_Amount }}
+
+Dear Appeals Department,
+
+I am writing to formally appeal the denial of the referenced claim for radiology services provided to the patient. 
+The procedure was medically necessary and performed following a direct referral from {{ Referred_Doctor }} without prior authorization. 
+
+While I acknowledge that prior authorization was required but not obtained for {{ Procedure }}, I respectfully request reconsideration based on the following reasons:
+
+The patient was referred to our facility by {{ Referred_Doctor }} for an urgent radiology procedure as {{ Clinical_Findings }}.
+
+
+ Given the patient's critical condition, delaying imaging to secure prior authorization would have jeopardized their health.
+
+Under the Texas Administrative Code (TAC), insurers must have a process for retrospective authorization or exceptions for medically urgent cases. Additionally, Texas Insurance Code Chapter 1352 states that failure to obtain prior authorization should not result in automatic denial if the procedure was necessary and met the criteria for medical urgency.
+
+
+As a healthcare provider, our priority is to ensure patients receive timely and necessary care to relieve their pain and prevent further health complications. In this case, the procedure was essential due to {{ Service_Justification }}.
+
+
+To support this appeal, I have attached the following documents for review:
+
+A copy of the original denial letter/EOB.
+
+Medical records, including documentation of medical necessity and the provider's referral.
+
+
+Given the urgency and necessity of the procedure, I kindly request that the denial be overturned and coverage for the radiology services be approved. 
+Our goal is to provide patients with the care they need to maintain their health and well-being, in alignment with established medical standards.
+
+We appreciate your prompt attention to this appeal and look forward to a favorable resolution. If additional information is needed, please contact us on the details mentioned.
+
+Sincerely,
+
+{{ Author_Name }}
+
+Billing Analyst,
+
+{{ Provider_Name }},
+
+Contact: {{ Author_Phone }}.

@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Appeal Letter Result</title>
+    <link rel="stylesheet" href="{{ APP_BASE_PATH }}/staticAppealFiling/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <a href="/">← Back</a>
+      <h1>Result for {{ claim_id }}</h1>
+      <div class="checks">
+        <h2>AI checks</h2>
+        <ul>
+          {% for label, ok in ai_checks.items() %}
+            <li>{{ '✅' if ok else '❌' }} {{ label }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <h2>Key Fields</h2>
+      <div class="grid">
+        <div><strong>Patient:</strong> {{ fields.get('Patient_Name','') }}</div>
+        <div><strong>Policy:</strong> {{ fields.get('Policy_No','') }}</div>
+        <div><strong>DOB:</strong> {{ fields.get('DOB','') }}</div>
+        <div><strong>DOS:</strong> {{ fields.get('DOS','') }}</div>
+        <div><strong>ICN:</strong> {{ fields.get('ICN_Number','') }}</div>
+        <div><strong>Payer:</strong> {{ fields.get('Payer_Name','') }}</div>
+        <div><strong>Denial:</strong> {{ fields.get('Denial_Category','') }}</div>
+      </div>
+      <h2>Selected Template</h2>
+      <p>{{ template_name }}</p>
+      <h2>Generated Letter</h2>
+      <pre class="letter">{{ letter }}</pre>
+    </div>
+  </body>
+</html>

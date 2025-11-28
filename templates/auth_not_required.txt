@@ -1,0 +1,37 @@
+Name of Patient: {{ Patient_Name }}
+
+Member ID: {{ Policy_No }}
+
+DOB: {{ DOB }}
+
+Claim: {{ ICN_Number }}
+
+DOS: {{ DOS }}
+
+Billed Amount: {{ Billed_Amount }}
+
+Dear Sir/Ma'am,
+
+I am writing on behalf of my patient, {{ Patient_Name }} to appeal the denial for absence of prior authorization the procedure performed on {{ DOS }}. I understand that prior authorization was required but not obtained for {{ Procedure }}. However, I respectfully request reconsideration of this decision for the following reasons:
+
+Circumstances Leading to Lack of Authorization: We have contacted Evicore regarding the authorisation and they informed us that no authorisation is needed for the CPT {{ CPT_Code }} for the patient and we have printed proof for the same that authorization is not required for the patient at billed dos. We proceeded with the procedure based on the results we received. As a Healthcare Team we always try our level best to help our patients in need so that they can heal by the ongoing medical situation and all of our patient can relief from their pain as soon as possible. The procedure was urgently needed due to the patient's continuous pain, which could have led to dangerous health complications and potentially impacted their ability to perform daily activities.
+
+Medical Necessity: Please find the attached Documents for reference. Enclosed with this appeal are documents supporting my request for reconsideration, including:
+
+No auth required print from Evicore.
+
+We requesting you to Kindly accept this letter, medical records and records that are attached. Given the urgency and medical necessity of the procedure, I kindly request that the denial be overturned and that coverage for the radiology services be approved. Our primary goal is to ensure our patients receive the care they need to maintain their health and well-being.
+
+We believe that providing this care was in the best interest of the patient's health and aligned with the standards of medical practice. to keep Health-care Providers motivated for their services. Non payment of the claim would be a financial loss to our provider who has rendered the services with good intentions. In consideration for the services rendered, our facility is seeking reimbursement from your office. We are requesting that you reconsider your denial of this claim and process the claim for payment.
+
+Thank you for your prompt attention to this appeal. I look forward to your favorable reconsideration.
+
+Sincerely,
+
+{{ Author_Name }}
+
+Billing Analyst,
+
+{{ Provider_Name }},
+
+Contact: {{ Author_Phone }}.

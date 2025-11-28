@@ -1,0 +1,10 @@
+.env
+*.zip
+*.exe
+*.pkg
+*.log
+logs/
+__pycache__/
+dist/
+build/
+

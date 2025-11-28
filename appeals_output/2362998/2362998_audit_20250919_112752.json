@@ -1,0 +1,90 @@
+{
+  "timestamp": "2025-09-19 11:27:52",
+  "patient_id": "2362998",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "MEDSOLUTIONS",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "DOS-05/20/2025 claim was billed to Medsolutions, checked Waystar found claim is dnd on 06/26/2025 under CLM# 06202025EE09075 stating for CPT-74178 Precertification/authorization/notification/pre-treatment absent.  So called insurance @8004676424 s/w Kelly, as per Rep claim dnd as Auth# absent, as TFL for retro auth is 14 days so there is no option for retro auth, they accept appeal through FAX# 615-468-4469 attn: Claims and appeal, TFL for submitting appeal is 180 days from DOD which is 06/26/2025. Further checked no AUTH# available on system.Call Ref# KELLY11072025. Hence routing the claim to appeal department. JHC_11/07/2025_SKAT. \r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "05/20/2025",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "Memorial MRI & Diagnostic,LLC",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Ramachandran Nair, Rekha",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "6/28/2025",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "Authorization",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "was",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "FAX",
+      "source": "DB"
+    },
+    "DOB": {
+      "value": "845834",
+      "source": "User"
+    },
+    "Policy_No": {
+      "value": "8403434",
+      "source": "User"
+    },
+    "Referred_Doctor": {
+      "value": "[45039459]",
+      "source": "User"
+    },
+    "Billed_Amount": {
+      "value": "45903ru",
+      "source": "User"
+    },
+    "Author_Name": {
+      "value": "45u45",
+      "source": "User"
+    },
+    "Author_Title": {
+      "value": "o4jro",
+      "source": "User"
+    },
+    "Author_Phone": {
+      "value": "5i4u5045",
+      "source": "User"
+    },
+    "CPT_Code": {
+      "value": "74178",
+      "source": "LLM"
+    },
+    "Service_Justification": {
+      "value": "[Service Justification]",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "[Clinical Findings]",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "[Procedure Name]",
+      "source": "LLM"
+    },
+    "Enclosures": {
+      "value": "[Enclosures]",
+      "source": "LLM"
+    }
+  }
+}

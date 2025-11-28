@@ -1,0 +1,223 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Review Fields</title>
+    <link rel="stylesheet" href="{{ APP_BASE_PATH }}/staticAppealFiling/styles.css" />
+  </head>
+  <body>
+    <div class="layout" id="app" data-claim="{{ claim_id }}">
+      <aside>
+        <div class="panel warn" id="warn-panel" style="display:none">
+          <h2>Warning</h2>
+          <div id="warn-text" class="muted"></div>
+        </div>
+        <div class="panel">
+          <h2>AI checks</h2>
+          <div class="progress">
+            <div class="bar" id="progress-bar"></div>
+          </div>
+          <ul id="ai-list">
+            {% for label, ok in ai_checks.items() %}
+              <li>{{ '✅' if ok else '❌' }} {{ label }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+      </aside>
+      <main>
+        <h1>Review and fill missing required fields</h1>
+        <p class="muted">Selected template: <span class="pill" id="tpl-name">{{ (template_name or '').replace('_',' ').replace('.txt','') }}</span></p>
+        <form method="post" action="{{ url_for('generate') }}" id="review-form">
+          <input type="hidden" name="claim_id" value="{{ claim_id }}" />
+          <div class="grid2">
+            <div>
+              <label>Patient_Name</label>
+              <input name="Patient_Name" id="f_Patient_Name" value="{{ fields.get('Patient_Name','') }}" />
+              <label>DOB (MM/DD/YYYY)</label>
+              <input name="DOB" id="f_DOB" value="{{ fields.get('DOB','') }}" />
+              <label>ICN_Number</label>
+              <input name="ICN_Number" id="f_ICN_Number" value="{{ fields.get('ICN_Number','') }}" />
+              <label>CPT_Description</label>
+              <input name="CPT_Description" id="f_CPT_Description" value="{{ fields.get('CPT_Description','') }}" />
+              <label>Billed_Amount</label>
+              <input name="Billed_Amount" id="f_Billed_Amount" value="{{ fields.get('Billed_Amount','') }}" />
+              <label>Author_Phone</label>
+              <input name="Author_Phone" id="f_Author_Phone" value="{{ fields.get('Author_Phone','') }}" />
+            </div>
+            <div>
+              <label>Policy_No</label>
+              <input name="Policy_No" id="f_Policy_No" value="{{ fields.get('Policy_No','') }}" />
+              <label>Author_Name</label>
+              <input name="Author_Name" id="f_Author_Name" value="{{ fields.get('Author_Name','') }}" />
+              <label>Denial_Category</label>
+              <input name="Denial_Category" id="f_Denial_Category" value="{{ fields.get('Denial_Category','') }}" />
+              <label>Denial_Code_Text</label>
+              <input name="Denial_Code_Text" id="f_Denial_Code_Text" value="{{ fields.get('Denial_Code_Text','') }}" />
+              <label>ReferringPhysician</label>
+              <input name="Referred_Doctor" id="f_Referred_Doctor" value="{{ fields.get('Referred_Doctor','') }}" />
+            </div>
+          </div>
+
+          {% set tpl = (template_name or '') %}
+          {% set show_mn = 'medical' in tpl %}
+          {% set show_auth = 'auth' in tpl %}
+
+          <div id="section-mn" class="{% if not show_mn %}hidden{% endif %}">
+            <h2>Medical Necessity fields</h2>
+            <div class="grid2">
+              <div>
+                <label>Units</label>
+                <input name="Units" id="f_Units" value="{{ fields.get('Units','') }}" />
+                <label>CPT_Description</label>
+                <textarea name="CPT_Description" id="f_CPT_Description_t">{{ fields.get('CPT_Description','') }}</textarea>
+                <label>Clinical_Findings</label>
+                <textarea name="Clinical_Findings" id="f_Clinical_Findings">{{ fields.get('Clinical_Findings','') }}</textarea>
+              </div>
+              <div>
+                <label>CPT_Code</label>
+                <input name="CPT_Code" id="f_CPT_Code" value="{{ fields.get('CPT_Code','') }}" />
+                <label>Service_Justification</label>
+                <textarea name="Service_Justification" id="f_Service_Justification">{{ fields.get('Service_Justification','') }}</textarea>
+                <label>Medical_Necessity_Justification</label>
+                <textarea name="Medical_Necessity_Justification" id="f_Medical_Necessity_Justification">{{ fields.get('Medical_Necessity_Justification','') }}</textarea>
+              </div>
+            </div>
+          </div>
+
+          <div id="section-auth" class="{% if not show_auth %}hidden{% endif %}">
+            <h2>No Auth fields</h2>
+            <div class="grid2">
+              <div>
+                <label>Referred_Doctor</label>
+                <input name="Referred_Doctor" id="f_Referred_Doctor2" value="{{ fields.get('Referred_Doctor','') }}" />
+                <label>Service_Justification</label>
+                <textarea name="Service_Justification" id="f_Service_Justification2">{{ fields.get('Service_Justification','') }}</textarea>
+              </div>
+              <div>
+                <label>Procedure</label>
+                <textarea name="Procedure" id="f_Procedure">{{ fields.get('Procedure','') }}</textarea>
+                <label>Clinical_Findings</label>
+                <textarea name="Clinical_Findings" id="f_Clinical_Findings2">{{ fields.get('Clinical_Findings','') }}</textarea>
+              </div>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button id="btn-generate" type="submit" {% if not allow_generate %}disabled title="Provide Denial_Category or Denial_Code_Text to proceed"{% endif %}>Generate Letter</button>
+          </div>
+        </form>
+      </main>
+    </div>
+    <script>
+      (function(){
+        const app = document.getElementById('app');
+        // Try dataset first, fallback to URL query param (for refresh support)
+        let claimId = app?.dataset?.claim;
+        if(!claimId){
+          const params = new URLSearchParams(window.location.search);
+          claimId = params.get('claim_id');
+        }
+        if(!claimId) return;
+        const asJson = (r)=>r.json();
+        const q = (id)=>document.getElementById(id);
+        const set = (id,val)=>{ const el=q(id); if(el){ el.value = (val??''); } };
+        const setText = (id,val)=>{ const el=q(id); if(el){ el.textContent = (val??''); } };
+
+        function applyFields(fields){
+          set('f_Patient_Name', fields['Patient_Name']);
+          set('f_DOB', fields['DOB']);
+          set('f_ICN_Number', fields['ICN_Number']);
+          set('f_CPT_Description', fields['CPT_Description']);
+          set('f_Billed_Amount', fields['Billed_Amount']);
+          set('f_Author_Phone', fields['Author_Phone']);
+          set('f_Policy_No', fields['Policy_No']);
+          set('f_Author_Name', fields['Author_Name']);
+          set('f_Denial_Category', fields['Denial_Category']);
+          set('f_Denial_Code_Text', fields['Denial_Code_Text']);
+          set('f_Referred_Doctor', fields['Referred_Doctor']);
+          set('f_Units', fields['Units']);
+          set('f_CPT_Description_t', fields['CPT_Description']);
+          set('f_Clinical_Findings', fields['Clinical_Findings']);
+          set('f_CPT_Code', fields['CPT_Code']);
+          set('f_Service_Justification', fields['Service_Justification']);
+          set('f_Medical_Necessity_Justification', fields['Medical_Necessity_Justification']);
+          set('f_Referred_Doctor2', fields['Referred_Doctor']);
+          set('f_Service_Justification2', fields['Service_Justification']);
+          set('f_Procedure', fields['Procedure']);
+          set('f_Clinical_Findings2', fields['Clinical_Findings']);
+        }
+
+        function applyStatus(data){
+          const pct = data.progress_pct||0;
+          const bar = document.getElementById('progress-bar');
+          if(bar){ bar.style.width = pct + '%'; }
+          const tplRaw = (data.template_name||'');
+          const tpl = tplRaw?tplRaw.replace('.txt','').replaceAll('_',' '):'';
+          setText('tpl-name', tpl || '');
+          const genAllowed = !!data.allow_generate;
+          const btn = document.getElementById('btn-generate');
+          if(btn){
+            if(genAllowed){ btn.removeAttribute('disabled'); btn.title=''; }
+            else { btn.setAttribute('disabled','disabled'); btn.title='Provide Denial_Category or Denial_Code_Text to proceed'; }
+          }
+          // Toggle denial-specific sections based on template
+          const showMn = tpl.toLowerCase().includes('medical');
+          const showAuth = tpl.toLowerCase().includes('auth');
+          const secMn = document.getElementById('section-mn');
+          const secAuth = document.getElementById('section-auth');
+          const toggleSection = (el, on)=>{
+            if(!el) return;
+            el.style.display = on ? 'block':'none';
+            el.querySelectorAll('input,textarea,select').forEach(n=>{
+              if(on) n.removeAttribute('disabled'); else n.setAttribute('disabled','disabled');
+            });
+          };
+          toggleSection(secMn, showMn);
+          toggleSection(secAuth, showAuth);
+          // Avoid duplicate field submissions when denial-specific sections are shown
+          const disable = (id,on)=>{ const el = q(id); if(!el) return; if(on) el.setAttribute('disabled','disabled'); else el.removeAttribute('disabled'); };
+          // Disable top-level CPT_Description when MN section is active (textarea variant is used)
+          disable('f_CPT_Description', showMn);
+          // Disable top-level Referred_Doctor when Auth section is active (section field is used)
+          disable('f_Referred_Doctor', showAuth);
+          // Re-render AI checks
+          const checks = data.ai_checks||{};
+          const al = q('ai-list');
+          if(al){
+            const order = [
+              'AR Notes found','Medical record text extracted','Procedure extracted','Clinical findings extracted','Service justification extracted',
+              'ICN fetched from EOB','ICN (AR Notes–EOB match)','ICN (AR Notes–EOB mismatch)','ICN not fetched from EOB',
+              'CPT not needed for this appeal','CPT code extracted','Denial code matches','Denial code does not match'
+            ];
+            const keys = Object.keys(checks);
+            const rows = (order.length?order:keys).map(k=>{
+              if(!(k in checks)) return '';
+              const ok = checks[k];
+              return `<li>${ok?'✅':'❌'} ${k}</li>`;
+            }).join('');
+            al.innerHTML = rows;
+          }
+        }
+
+        function poll(){
+          fetch(`{{ url_for('status') }}?claim_id=${encodeURIComponent(claimId)}`).then(asJson).then((data)=>{
+            applyFields(data.fields||{});
+            applyStatus(data);
+            // Warning panel
+            const warn = (data.warning||'').trim();
+            const wp = document.getElementById('warn-panel');
+            const wt = document.getElementById('warn-text');
+            if(warn){
+              if(wp){ wp.style.display='block'; }
+              if(wt){ wt.textContent = warn; }
+            }
+            if(!(data.is_done)){
+              setTimeout(poll, 900);
+            }
+          }).catch(()=>{ setTimeout(poll, 1500); });
+        }
+        poll();
+      })();
+    </script>
+  </body>
+</html>

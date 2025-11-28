@@ -1,0 +1,33 @@
+{
+  "client_id": "mri",
+  "client_name": "MRI Client",
+  "extends": "default",
+  "campaign_id": 63,
+  "field_mappings": {
+    "Primary_Insurance_Name": 18,
+    "AR_Notes": 21,
+    "DOS": 23,
+    "Provider_Name": 24,
+    "Patient_Name": 25,
+    "Denial_Date": 208,
+    "Denial_Category": 209,
+    "Denial_Code_Text": 301
+  },
+  "file_paths": {
+    "appeal_base_dir": "Appeal",
+    "appeals_output_dir": "appeals",
+    "templates_dir": "templates",
+    "blob_cache_dir": "blob_cache"
+  },
+  "validation_rules": {
+    "claim_id_pattern": "^\\d{4,}$",
+    "data_types": {
+      "ClaimID": "int",
+      "Units": "int"
+    },
+    "required_fields": ["DOB", "Policy_No", "Billed_Amount", "Author_Name", "Author_Phone", "Denial_Reason"],
+    "cpt_code_pattern": "^\\d{5}$",
+    "units_must_be_positive": true
+  }
+}
+

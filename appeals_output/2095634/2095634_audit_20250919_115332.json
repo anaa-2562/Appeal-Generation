@@ -1,0 +1,69 @@
+{
+  "timestamp": "2025-09-19 11:53:32",
+  "patient_id": "2095634",
+  "field_sources": {
+    "Primary_Insurance_Name": {
+      "value": "UNITED HEALTHCARE",
+      "source": "DB"
+    },
+    "AR_Notes": {
+      "value": "Claim# EL036851660045798622 denied on 04/19/2024 UHC denied for no auth. No valid auth found in EXA for the billed dos. Hence need to send the courtesy appeal through UHC portal or fax# 8019382100. Appeal TFL- 90 days from dod. JHC_TT 04/01/2025\r\n",
+      "source": "DB"
+    },
+    "DOS": {
+      "value": "04/01/2024",
+      "source": "DB"
+    },
+    "Provider_Name": {
+      "value": "#N/A",
+      "source": "DB"
+    },
+    "Patient_Name": {
+      "value": "Ordonez, Grosvin",
+      "source": "DB"
+    },
+    "Denial_Date": {
+      "value": "4/16/2024",
+      "source": "DB"
+    },
+    "Denial_Category": {
+      "value": "Authorization",
+      "source": "DB"
+    },
+    "ICN_Number": {
+      "value": "EL036851660045798622",
+      "source": "DB"
+    },
+    "Submission_Mode": {
+      "value": "Portal or Fax",
+      "source": "DB"
+    },
+    "CPT_Description": {
+      "value": "CT Abdomen Pelvis W WO Contrast",
+      "source": "LLM"
+    },
+    "Service_Justification": {
+      "value": "The patient presented with persistent symptoms including constipation, early satiety, bloating, and fatigue. Advanced imaging was required to thoroughly assess the abdominal and pelvic organs for potential underlying causes of these symptoms.",
+      "source": "LLM"
+    },
+    "Clinical_Findings": {
+      "value": "The CT scan did not reveal any acute abnormalities. Notable findings included an enlarged prostate gland with associated bladder muscle changes, diffuse thickening of the urinary bladder wall, and a left-sided inguinal hernia containing fat. Additionally, there were chronic changes at the L5 vertebra with mild forward displacement over S1. No evidence of diverticulitis, mass lesions, kidney stones, hydronephrosis, or lymph node enlargement was identified.",
+      "source": "LLM"
+    },
+    "Medical_Necessity_Justification": {
+      "value": "This imaging study was medically necessary to investigate the patient's ongoing gastrointestinal and constitutional symptoms, and to rule out serious or treatable abdominal and pelvic conditions that could explain the clinical presentation.",
+      "source": "LLM"
+    },
+    "Procedure": {
+      "value": "CT scan of the abdomen and pelvis with and without contrast",
+      "source": "LLM"
+    }
+  },
+  "raw_extracted_fields": {
+    "Procedure": "CT Abdomen Pelvis W WO Contrast",
+    "Service_Justification": "Patient history of constipation, early satiety, bloating, and fatigue. Imaging performed to evaluate abdominal and pelvic organs for possible causes.",
+    "Clinical_Findings": "No acute abnormalities. Enlarged prostate gland with detrusor hypertrophy. Diffuse urinary bladder wall thickening. Left-sided fat-containing inguinal hernia. Chronic palatoplasty defects at L5 with grade 1 anterolisthesis of L5 over S1. No evidence of diverticulitis, mass lesions, hydronephrosis, stones, or adenopathy.",
+    "Diagnosis_Codes": "",
+    "Medical_Necessity_Justification": "Imaging was medically necessary to evaluate symptoms of constipation, early satiety, bloating, and fatigue, and to assess for possible abdominal or pelvic pathology."
+  }
+}
